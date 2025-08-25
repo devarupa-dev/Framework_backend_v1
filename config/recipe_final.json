@@ -1,0 +1,44 @@
+[
+  {
+    "task_id": "vibration_detector__cam07__5fcf0607",
+    "camera_id": "cam07",
+    "application_id": "vibration_detector",
+    "application": {
+      "module": "plugins.application.vibrationdetection",
+      "type": "VibrationDetection",
+      "config": {
+        "roi": {
+          "x": 100,
+          "y": 100,
+          "width": 200,
+          "height": 200
+        },
+        "mse_threshold": 300.0,
+        "stable_threshold": 2.0,
+        "motion_blur": false,
+        "title": "Vibration Monitor",
+        "model_config": {
+          "confidence": "0.9"
+        }
+      }
+    }
+  },
+  {
+    "task_id": "fire_detector_yolo__cam01__7b8a20d6",
+    "camera_id": "cam01",
+    "application_id": "fire_detector_yolo",
+    "application": {
+      "module": "plugins.application.objectdetection",
+      "type": "ObjectDetectionTask",
+      "config": {
+        "model_type": "ObjectDetectorYOLO",
+        "model_module": "plugins.model.object_detector.yolo_object",
+        "model_config": {
+          "model_path": "models/yolov8_fire.pt",
+          "class_labels_path": "class_labels/yolo_fire.json",
+          "conf": 0.5
+        }
+      }
+    }
+  }
+]

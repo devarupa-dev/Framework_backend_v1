@@ -1,0 +1,109 @@
+{
+  "vibration_detector": {
+    "module": "plugins.application.vibrationdetection",
+    "type": "VibrationDetection",
+    "config": {
+      "roi": {
+        "x": 100,
+        "y": 100,
+        "width": 200,
+        "height": 200
+      },
+      "mse_threshold": 300.0,
+      "stable_threshold": 2.0,
+      "motion_blur": false,
+      "title": "Vibration Monitor"
+    }
+  },
+  "object_counter_ssd": {
+    "type": "ObjectCounter",
+    "module": "plugins.application.objectcounter",
+    "config": {
+      "model_type": "ObjectDetectorMobileNetSSD",
+      "model_module": "plugins.model.object_detector.ssd_object",
+      "model_config": {
+        "model_path": "models/mobilenet_iter_73000.caffemodel",
+        "config_path": "models/deploy.prototxt",
+        "class_labels_path": "class_labels/ssd_classes.json",
+        "conf": 0.4
+      }
+    }
+  },
+  "object_counter_yolo": {
+    "type": "ObjectCounter",
+    "module": "plugins.application.objectcounter",
+    "config": {
+      "model_type": "ObjectDetectorYOLO",
+      "model_module": "plugins.model.object_detector.yolo_object",
+      "model_config": {
+        "model_path": "models/yolo11l.pt",
+        "class_labels_path": "class_labels/yolo_classes.json",
+        "conf": 0.4
+      }
+    }
+  },
+  "fire_detector_yolo": {
+    "type": "ObjectDetectionTask",
+    "module": "plugins.application.objectdetection",
+    "config": {
+      "model_type": "ObjectDetectorYOLO",
+      "model_module": "plugins.model.object_detector.yolo_object",
+      "model_config": {
+        "model_path": "models/yolov8_fire.pt",
+        "class_labels_path": "class_labels/yolo_fire.json",
+        "conf": 0.4
+      }
+    }
+  },
+  "intrusion_detector_yolo": {
+    "module": "plugins.application.intrusiondetection",
+    "type": "IntrusionDetection",
+    "config": {
+      "roi_points": [
+        [72,239],
+        [476,247],
+        [486,416],
+        [94,408]],
+      "model_type": "ObjectDetectorYOLO",
+      "model_module": "plugins.model.object_detector.yolo_object",
+      "model_config": {
+        "model_path": "models/yolo11l.pt",
+        "class_labels_path": "class_labels/yolo_classes.json",
+        "conf": 0.4
+      },
+      "min_score": 0.50,
+      "max_boxes": 20,
+      "class_map": {
+        "0": "Person"
+      },
+      "intrusion_per_frame": 0,
+      "title": "Intrusion Detection"
+    }
+  },
+  "intrusion_detector_ssd": {
+    "module": "plugins.application.intrusiondetection",
+    "type": "IntrusionDetection",
+    "config": {
+      "roi_points": [
+        [72,239],
+        [476,247],
+        [486,416],
+        [94,408]],
+      "model_type": "ObjectDetectorMobileNetSSD",
+      "model_module": "plugins.model.object_detector.ssd_object",
+      "model_config": {
+        "model_path": "models/mobilenet_iter_73000.caffemodel",
+        "config_path": "models/deploy.prototxt",
+        "class_labels_path": "class_labels/ssd_classes.json",
+        "conf": 0.4
+      },
+      "min_score": 0.50,
+      "max_boxes": 20,
+      "class_map": {
+        "0": "Person"
+      },
+      "intrusion_per_frame": 0,
+      "title": "Intrusion Detection"
+    }
+  }
+}

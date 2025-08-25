@@ -1,0 +1,21 @@
+{
+    "VibrationDetection":{
+        "module": "plugins.application.vibrationdetection"
+    },
+    "ObjectCounter":{
+        "module": "plugins.application.objectcounter",
+        "model_type":{
+            "SSD":{
+                "model_module": "plugins.model.object_detector.ssd_object",
+                "model_path": "models/mobilenet_iter_73000.caffemodel",
+                "config_path": "models/deploy.prototxt",
+                "class_labels_path": "class_labels/ssd_classes.json"
+            },
+            "YOLO":{
+                "model_module": "plugins.model.object_detector.yolo_object",
+                "model_path": "models/yolo11l.pt",
+                "class_labels_path": "class_labels/yolo_classes.json"
+            }
+        }
+    }
+}

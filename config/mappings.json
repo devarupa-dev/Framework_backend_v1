@@ -1,0 +1,20 @@
+[
+  {
+    "camera": "cam01",
+    "application": "fire_detector_yolo",
+    "config": {
+      "model_config": {
+        "confidence": "0.9"
+      }
+    }
+  },
+  {
+    "camera": "cam07",
+    "application": "vibration_detector",
+    "config": {
+      "model_config": {
+        "confidence": "0.9"
+      }
+    }
+  }
+]

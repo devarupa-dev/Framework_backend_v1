@@ -1,0 +1,22 @@
+{
+    "RTSP":{
+        "module": "plugins.camera.ip.rtsp_camera",
+        "resolution": [1280, 720]
+    },
+    "BaslerCamera":{
+        "module": "plugins.camera.ip.rtsp_camera",
+        "resolution": [1280, 720]
+    },
+    "PLC":{
+        "module": "plugins.camera.ip.rtsp_camera",
+        "resolution": [1280, 720]
+    },
+    "Camera":{
+        "module": "plugins.camera.ip.rtsp_camera",
+        "resolution": [1280, 720]
+    },
+    "Sensor":{
+        "module": "plugins.camera.ip.rtsp_camera",
+        "resolution": [1280, 720]
+    }
+}

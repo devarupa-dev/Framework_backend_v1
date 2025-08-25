@@ -1,0 +1,40 @@
+[
+  {
+    "id": "p107",
+    "name": "fire_detector_yolo",
+    "department": "SMS-3",
+    "alias": "test99999999",
+    "version": "123",
+    "camera": [
+      {
+        "camera": "cam01",
+        "model": "yolo",
+        "modelConfig": {
+          "confidence": "0.9"
+        }
+      }
+    ],
+    "createdAt": "2025-08-22T11:07:54.291Z",
+    "config": {},
+    "enabled": false
+  },
+  {
+    "id": "p106",
+    "name": "vibration_detector",
+    "department": "SMS-3",
+    "alias": "test12345",
+    "version": "123",
+    "camera": [
+      {
+        "camera": "cam07",
+        "model": "yolo",
+        "modelConfig": {
+          "confidence": "0.9"
+        }
+      }
+    ],
+    "createdAt": "2025-08-22T11:04:31.540Z",
+    "config": {},
+    "enabled": true
+  }
+]
